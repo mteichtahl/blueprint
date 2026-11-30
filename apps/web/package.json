@@ -17,7 +17,7 @@
     "@fontsource/lexend-exa": "^5.3.0",
     "@tiptap/extension-placeholder": "^3.33.0",
     "@tiptap/extension-table": "^3.33.0",
-    "@tiptap/markdown": "^3.33.0",
+    "@tiptap/markdown": "^3.35.0",
     "@tiptap/pm": "^3.33.0",
     "@tiptap/react": "^3.33.0",
     "@tiptap/starter-kit": "^3.33.0",
